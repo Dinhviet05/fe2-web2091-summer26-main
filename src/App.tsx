@@ -6,6 +6,10 @@ import type { FormProps } from "antd";
 import Bai1 from "./lap2/bai1";
 import Bai2 from "./lap2/bai2";
 import Bai3 from "./lap2/bai3";
+import Lap3bai1 from "./lap3/lap3bai1";
+import Lap3bai2 from "./lap3/lap3bai2";
+import Lap3bai3 from "./lap3/lap3bai3";
+import Lap3bai4 from "./lap3/lap3bai4";
 
 type FieldType = {
   username?: string;
@@ -149,7 +153,7 @@ function App() {
         </div>
 
      
-        <Form
+        {/* <Form
           name="basic"
           labelCol={{ span: 6 }}
           wrapperCol={{ span: 12 }}
@@ -274,10 +278,14 @@ function App() {
               Add User
             </Button>
           </Form>
-        </Modal>
-          <Bai1 />
+        </Modal> */}
+          {/* <Bai1 />
           <Bai2 />
-          <Bai3 /> 
+          <Bai3 />  */}
+          {/* <Lap3bai1 />
+          <Lap3bai2 />
+          <Lap3bai3 /> */}
+          <Lap3bai4 />
       </div>
       <Toaster />
     </>
