@@ -10,6 +10,8 @@ import Lap3bai1 from "./lap3/lap3bai1";
 import Lap3bai2 from "./lap3/lap3bai2";
 import Lap3bai3 from "./lap3/lap3bai3";
 import Lap3bai4 from "./lap3/lap3bai4";
+import bai1lap4 from "./lap4/bai1lap4";
+import Bai1lap4 from "./lap4/bai1lap4";
 
 type FieldType = {
   username?: string;
@@ -285,7 +287,9 @@ function App() {
           {/* <Lap3bai1 />
           <Lap3bai2 />
           <Lap3bai3 /> */}
-          <Lap3bai4 />
+          {/* <Lap3bai4 /> */}
+         <Bai1lap4 />
+
       </div>
       <Toaster />
     </>

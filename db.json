@@ -1,3 +1,20 @@
 {
-  "stories": []
+  "stories": [
+    {
+      "id": 1,
+      "title": "One Piece",
+      "author": "Eiichiro Oda",
+      "description": "Vua hải tặc",
+      "image": "https://picsum.photos/100",
+      "createdAt": "2026-07-16T10:00:00"
+    },
+    {
+      "id": 2,
+      "title": "Naruto",
+      "author": "Masashi Kishimoto",
+      "description": "Ninja làng Lá",
+      "image": "https://picsum.photos/101",
+      "createdAt": "2026-07-15T10:00:00"
+    }
+  ]
 }
