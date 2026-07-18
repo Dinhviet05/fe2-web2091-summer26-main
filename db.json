@@ -1,4 +1,24 @@
 {
+  "categories": [
+    {
+      "id": 1,
+      "title": "Manga",
+      "description": "Truyện Nhật",
+      "active": true
+    },
+    {
+      "id": 2,
+      "title": "Manhwa",
+      "description": "Truyện Hàn",
+      "active": true
+    },
+    {
+      "id": 3,
+      "title": "Comic",
+      "description": "Truyện Mỹ",
+      "active": true
+    }
+  ],
   "stories": [
     {
       "id": 1,
@@ -15,6 +35,14 @@
       "description": "Ninja làng Lá",
       "image": "https://picsum.photos/101",
       "createdAt": "2026-07-15T10:00:00"
+    },
+    {
+      "title": "edfrtg",
+      "author": "tgtyh",
+      "categoryId": 2,
+      "cover": "ertgyhjkmrtghyuj",
+      "description": "rftgyhujikol",
+      "id": 3
     }
   ]
 }
