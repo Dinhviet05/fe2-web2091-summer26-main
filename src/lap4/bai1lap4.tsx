@@ -1,7 +1,7 @@
 import { Table, Image, Spin, Button } from "antd";
 import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
-
+import { Link } from "react-router-dom";
 const Bai1lap4   = () => {
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["stories"],
@@ -51,14 +51,17 @@ const Bai1lap4   = () => {
         new Date(date).toLocaleDateString("vi-VN"),
     },
     {
+      title: ""
+    },
+    {
       title: "Action",
-      render: (_: any, record: any) => (
-        <Button
-          danger
-          onClick={() => handleDelete(record.id)}
-        >
-          Xóa
+      render: (record: any) => (
+        <>
+        <Button danger>
+           <Link to={`/edit/${record.id}`}>Edit</Link>
         </Button>
+        <Button danger onClick={() => handleDelete(record.id)}>Xóa</Button>
+        </>
       ),
     },
   ];

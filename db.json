@@ -21,20 +21,12 @@
   ],
   "stories": [
     {
-      "id": 1,
-      "title": "One Piece",
-      "author": "Eiichiro Oda",
-      "description": "Vua hải tặc",
-      "image": "https://picsum.photos/100",
-      "createdAt": "2026-07-16T10:00:00"
-    },
-    {
-      "id": 2,
+      "image": "https://picsum.photos/101",
       "title": "Naruto",
       "author": "Masashi Kishimoto",
       "description": "Ninja làng Lá",
-      "image": "https://picsum.photos/101",
-      "createdAt": "2026-07-15T10:00:00"
+      "createdAt": "2026-07-15T10:00:00",
+      "id": 2
     },
     {
       "title": "edfrtg",
@@ -43,6 +35,52 @@
       "cover": "ertgyhjkmrtghyuj",
       "description": "rftgyhujikol",
       "id": 3
+    },
+    {
+      "title": "yhyh",
+      "author": "gtv",
+      "categoryId": 2,
+      "cover": "5",
+      "description": "hyhyh",
+      "id": 4
+    },
+    {
+      "title": "yhyh",
+      "author": "gtv",
+      "categoryId": 2,
+      "cover": "5",
+      "description": "hyhyh",
+      "id": 5
+    },
+    {
+      "image": "weretuyio]",
+      "title": "đrêre",
+      "author": "đAQWERTYUKILO;",
+      "description": "d5ftygjuj",
+      "id": 8
+    },
+    {
+      "title": "ewe3e",
+      "author": "đw",
+      "categoryId": 2,
+      "cover": "2e434t5",
+      "description": "2e3rt56",
+      "id": 9
+    },
+    {
+      "title": "ưqwerg",
+      "author": "ewertth",
+      "categoryId": 2,
+      "cover": "qưertyju",
+      "description": "qrwtjykl",
+      "id": 10
+    },
+    {
+      "image": "qưertui",
+      "title": "ưefghj",
+      "author": "ưertjykui",
+      "description": "adefgrhtylik",
+      "id": 11
     }
   ]
 }
